@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSX Runner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- 标签栏 -->
+        <div class="tab-bar">
+            <div class="tabs-container" id="tabsContainer">
+                <!-- 标签页将在这里动态添加 -->
+            </div>
+            <button class="new-tab-btn" id="newTabBtn" title="新建标签页">+</button>
+        </div>
+
+        <!-- 主内容区域 -->
+        <div class="main-content">
+            <div class="tab-content" id="tabContent">
+                <!-- 标签页内容将在这里显示 -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 拖拽覆盖层 -->
+    <div class="drag-overlay" id="dragOverlay">
+        <div class="drag-message">
+            <div class="drag-icon">📁</div>
+            <div class="drag-text">拖拽JSX文件到这里运行</div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+{
+  "name": "jsx-runner",
+  "version": "1.0.0",
+  "description": "一个支持拖拽运行JSX文件的Windows桌面应用",
+  "main": "src/main.js",
+  "homepage": "./",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --publish=never"
+  },
+  "keywords": ["electron", "jsx", "react", "drag-drop"],
+  "author": "JSX Runner",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "dependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-react": "^7.22.15",
+    "@babel/standalone": "^7.23.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "build": {
+    "appId": "com.jsxrunner.app",
+    "productName": "JSX Runner",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "src/**/*",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": ["x64"]
+        }
+      ],
+      "sign": false
+    },
+    "compression": "maximum",
+    "nsis": false,
+    "portable": {
+      "artifactName": "JSX-Runner-Portable.exe"
+    }
+  }
+}
