@@ -14,6 +14,8 @@ build/
 *.rpm
 *.tar.gz
 *.zip
+# 例外：发布文件
+!JSX-Runner-Portable.zip
 
 # Electron 相关
 electron-builder-output/
